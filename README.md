@@ -8,7 +8,6 @@ Ce site présente son parcours, ses domaines d’apprentissage et ses initiative
 
 - **EKEVYA** — concept de super-application financière et commerciale orientée vers les usages africains. Le projet est en phase de structuration et d’architecture.
 - **BCZ Academy** — initiative de formation en cybersécurité : parcours d’apprentissage, SOC, pentest et challenges techniques.
-- **MyTerraViva** — plateforme liée à des initiatives de participation agricole et à la présentation de produits agricoles.
 - **Alipax** — initiative technologique orientée vers le développement logiciel et les solutions numériques.
 
 ## Technologies et domaines
